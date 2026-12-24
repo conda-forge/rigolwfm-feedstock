@@ -1,6 +1,5 @@
 {% set name = "RigolWFM" %}
-{% set version = "1.6.0" %}
-{% set python_min = "3.10" %}
+{% set version = "1.6.3" %}
 
 package:
   name: {{ name|lower }}
@@ -8,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | lower }}-{{ version }}.tar.gz
-  sha256: d01a5ef31e8093892c69972449c2ab1357808f4c03096dcc6cf5bb83d5532c87
+  sha256: 96a785fc4fe20f312a31cad0c432de86eed3197f37287b28a52a594cc079204e
 
 build:
   entry_points:
